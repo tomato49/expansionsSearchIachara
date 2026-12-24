@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "いあきゃら✦探索者検索",
-  "version": "0.1.0",
-  "description": "いあきゃらのマイページのキャラクターデータを使って、探索者を検索・フィルタリングします。",
+  "name": "探索者検索 for いあきゃら（非公式）",
+  "version": "1.0.1",
+  "description": "いあきゃらのマイページのキャラクターデータを使って、探索者を検索・絞り込みます。",
   "permissions": [
     "storage"
   ],
@@ -41,7 +41,7 @@
       "16": "icons/icon16.png",
       "32": "icons/icon32.png"
     },
-    "default_title": "いあきゃら✦探索者検索を開く"
+    "default_title": "探索者検索 for いあきゃら（非公式）"
   },
   "web_accessible_resources": [
     {
