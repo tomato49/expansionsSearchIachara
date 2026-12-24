@@ -33,8 +33,9 @@ const isCurrentVer = ch => (ch.data?.version || '7th').startsWith(currentVer);
 
 // ===== データの読み込み =====
 function loadChars(parsed) {
-  // APIは作成日の古い順で返すので、新しい順に並べ替えて表示する
-  allChars = [...parsed].reverse();
+  // APIの返す順番には頼らず、更新日(updatedAt)の新しい順に並べ替える
+  const time = ch => Date.parse(ch.updatedAt) || 0; // 日付が無いものは末尾へ
+  allChars = [...parsed].sort((a, b) => time(b) - time(a));
   document.getElementById('noData').style.display = 'none';
   document.getElementById('cardGrid').style.display = 'grid';
   buildSkillSelect();

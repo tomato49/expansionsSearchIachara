@@ -8,6 +8,7 @@ function optimizeChars(chars) {
     const d = ch.data || {};
     return {
       id: ch.id,
+      updatedAt: ch.updatedAt, // 並び順(更新日の新しい順)に使う
       data: {
         version: d.version,
         profile: d.profile,
